@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "at": 1796543044,
-  "games": 426133,
-  "through": "2026.12.06",
+  "at": 1796629266,
+  "games": 426146,
+  "through": "2026.12.07",
   "base": {
     "file": "howdah-games-20261118-075206.db.zst",
     "size": 142493412,
@@ -14,64 +14,64 @@
   },
   "deltas": [
     {
-      "file": "howdah-games-20261206-074404-since-20261205-074348.db.zst",
-      "size": 19867,
-      "sha256": "ca83e52762fc48388c4d46f73bed75c1fb881c3db6780ca9e728c672b05b0499",
-      "unpackedSize": 114688,
+      "file": "howdah-games-20261207-074106-since-20261206-074404.db.zst",
+      "size": 13711,
+      "sha256": "5b091be53a9d08d6a24b8901d4c27ac7068831a7272ea2e382969245e48e7b13",
+      "unpackedSize": 94208,
       "schema": 3,
-      "games": 36,
+      "games": 13,
+      "since": 1796543044,
+      "at": 1796629266
+    },
+    {
+      "file": "howdah-games-20261207-074106-since-20261205-074348.db.zst",
+      "size": 26826,
+      "sha256": "92a3925192cc682313b053e5db5289051041f00e752bc8be6a23dab1bc5d70a7",
+      "unpackedSize": 126976,
+      "schema": 3,
+      "games": 49,
       "since": 1796456628,
-      "at": 1796543044
+      "at": 1796629266
     },
     {
-      "file": "howdah-games-20261206-074404-since-20261204-074515.db.zst",
-      "size": 24318,
-      "sha256": "319165d1fd708b252cff9331a51e19076abc0b4cdf1646794b27ea7b8f36be87",
-      "unpackedSize": 118784,
+      "file": "howdah-games-20261207-074106-since-20261203-074243.db.zst",
+      "size": 39344,
+      "sha256": "e10e0134e94176f4c9d44e062e6a0762fde84eafe346942f2c2682d1f455b7fd",
+      "unpackedSize": 147456,
       "schema": 3,
-      "games": 45,
-      "since": 1796370315,
-      "at": 1796543044
+      "games": 72,
+      "since": 1796283763,
+      "at": 1796629266
     },
     {
-      "file": "howdah-games-20261206-074404-since-20261202-074418.db.zst",
-      "size": 54666,
-      "sha256": "fe858e4df2e711fe438209c0e7a1bee037f0d79db56d7e2d247f36812d7b8a8b",
-      "unpackedSize": 176128,
+      "file": "howdah-games-20261207-074106-since-20261129-074012.db.zst",
+      "size": 131221,
+      "sha256": "fc87a36255a0569f1cb57844f7e33b7364e82d1cf0f056a1d7363f54377ff272",
+      "unpackedSize": 348160,
       "schema": 3,
-      "games": 105,
-      "since": 1796197458,
-      "at": 1796543044
+      "games": 262,
+      "since": 1795938012,
+      "at": 1796629266
     },
     {
-      "file": "howdah-games-20261206-074404-since-20261128-074308.db.zst",
-      "size": 140051,
-      "sha256": "1907f61846e682184bfd21ce0719c253b22e9d948f26f72aaae3944e5799a539",
-      "unpackedSize": 364544,
+      "file": "howdah-games-20261207-074106-since-20261121-074500.db.zst",
+      "size": 190687,
+      "sha256": "981b7faaffc5e434ea75958ab1349ea1f0f1386a564febf90a9d4ef61839fc7c",
+      "unpackedSize": 483328,
       "schema": 3,
-      "games": 279,
-      "since": 1795851788,
-      "at": 1796543044
+      "games": 393,
+      "since": 1795247100,
+      "at": 1796629266
     },
     {
-      "file": "howdah-games-20261206-074404-since-20261121-050712.db.zst",
-      "size": 201241,
-      "sha256": "087d25968afcfacab98c715aaf2dd1da993ba24c8c81d40aa1efa7bcd0ed7cc0",
-      "unpackedSize": 499712,
+      "file": "howdah-games-20261207-074106-since-20261118-075206.db.zst",
+      "size": 430698,
+      "sha256": "04ff7ed86d47d297dec467207257e9d47f34fb203fb024ef4b0dbcf0adcabe66",
+      "unpackedSize": 1036288,
       "schema": 3,
-      "games": 421,
-      "since": 1795237632,
-      "at": 1796543044
-    },
-    {
-      "file": "howdah-games-20261206-074404-since-20261118-075206.db.zst",
-      "size": 424787,
-      "sha256": "726bb0ba1938cdf26f6be9420afd7c80be83fa10be01b5c943fb64444e079045",
-      "unpackedSize": 1028096,
-      "schema": 3,
-      "games": 1004,
+      "games": 1017,
       "since": 1794988326,
-      "at": 1796543044
+      "at": 1796629266
     }
   ]
 }
