@@ -1,8 +1,8 @@
 {
   "format": 1,
-  "at": 1797925271,
-  "games": 426516,
-  "through": "2026.12.22",
+  "at": 1798011876,
+  "games": 426544,
+  "through": "2026.12.23",
   "base": {
     "file": "howdah-games-20261118-075206.db.zst",
     "size": 142493412,
@@ -14,74 +14,74 @@
   },
   "deltas": [
     {
-      "file": "howdah-games-20261222-074111-since-20261221-074312.db.zst",
-      "size": 19162,
-      "sha256": "7447149fb213a8d88f7aa014054bebd9440c07e8feaf00c2b8b68ec357774be8",
-      "unpackedSize": 110592,
+      "file": "howdah-games-20261223-074436-since-20261222-074111.db.zst",
+      "size": 20874,
+      "sha256": "448b9a37d3832241721abd06cd08e41c9720931c055129fd9829174d30374cc8",
+      "unpackedSize": 114688,
       "schema": 3,
-      "games": 27,
+      "games": 28,
+      "since": 1797925271,
+      "at": 1798011876
+    },
+    {
+      "file": "howdah-games-20261223-074436-since-20261221-074312.db.zst",
+      "size": 32241,
+      "sha256": "46805cb79dada1075b5c9fe8adf6d5a5c43ce3e77116733bb69094d9b6bba43c",
+      "unpackedSize": 135168,
+      "schema": 3,
+      "games": 55,
       "since": 1797838992,
-      "at": 1797925271
+      "at": 1798011876
     },
     {
-      "file": "howdah-games-20261222-074111-since-20261220-074157.db.zst",
-      "size": 32237,
-      "sha256": "ad67c14179eadb9c784b80b25afb7c4ef8facc669f187bea6f4d30dc0793a6c9",
-      "unpackedSize": 131072,
+      "file": "howdah-games-20261223-074436-since-20261219-074140.db.zst",
+      "size": 50362,
+      "sha256": "883f67d3934c91f4f8dc215fa3bad8909a51916cc66610451fda892c068a8637",
+      "unpackedSize": 167936,
       "schema": 3,
-      "games": 58,
-      "since": 1797752517,
-      "at": 1797925271
+      "games": 102,
+      "since": 1797666100,
+      "at": 1798011876
     },
     {
-      "file": "howdah-games-20261222-074111-since-20261218-074432.db.zst",
-      "size": 41383,
-      "sha256": "5ff4690dc0dcd9efd0992966f266a0157b203a641367935e8cec9c61bc8afad5",
-      "unpackedSize": 147456,
+      "file": "howdah-games-20261223-074436-since-20261215-074109.db.zst",
+      "size": 93727,
+      "sha256": "0769c37b2d4a9bf1ab029823e01ae2bdf073ec5e2c6f53b835d9f07f633859bf",
+      "unpackedSize": 266240,
       "schema": 3,
-      "games": 80,
-      "since": 1797579872,
-      "at": 1797925271
+      "games": 220,
+      "since": 1797320469,
+      "at": 1798011876
     },
     {
-      "file": "howdah-games-20261222-074111-since-20261214-074109.db.zst",
-      "size": 96141,
-      "sha256": "04b80dec8b1dc8aff8746dcc8100755fdb28797a1a9422c3393953a2cae64016",
-      "unpackedSize": 270336,
+      "file": "howdah-games-20261223-074436-since-20261207-074106.db.zst",
+      "size": 176819,
+      "sha256": "a44e96469dd4bd01a7191649cb0faf6fec32f1eca4d73e07af14791b5b3aa076",
+      "unpackedSize": 450560,
       "schema": 3,
-      "games": 223,
-      "since": 1797234069,
-      "at": 1797925271
+      "games": 398,
+      "since": 1796629266,
+      "at": 1798011876
     },
     {
-      "file": "howdah-games-20261222-074111-since-20261206-074404.db.zst",
-      "size": 170775,
-      "sha256": "bcfbafad93e7f5a0da3bd65ec6e775b307a8b7a98269ad393dffda148c0f7342",
-      "unpackedSize": 434176,
+      "file": "howdah-games-20261223-074436-since-20261121-074500.db.zst",
+      "size": 350239,
+      "sha256": "4be8195376bdd0045ca6b6887f34cc8a66aaccf02bd8e36f734c62c23d0197de",
+      "unpackedSize": 835584,
       "schema": 3,
-      "games": 383,
-      "since": 1796543044,
-      "at": 1797925271
+      "games": 791,
+      "since": 1795247100,
+      "at": 1798011876
     },
     {
-      "file": "howdah-games-20261222-074111-since-20261121-050712.db.zst",
-      "size": 355101,
-      "sha256": "617027514a924fb71c08fa9299149ef646a11e9df3245cfb4fee823e96baa120",
-      "unpackedSize": 860160,
+      "file": "howdah-games-20261223-074436-since-20261118-075206.db.zst",
+      "size": 586340,
+      "sha256": "22fc57819ad6c63e101e56be80559c7f5b582263e91367b45433a66e7b151e7a",
+      "unpackedSize": 1384448,
       "schema": 3,
-      "games": 804,
-      "since": 1795237632,
-      "at": 1797925271
-    },
-    {
-      "file": "howdah-games-20261222-074111-since-20261118-075206.db.zst",
-      "size": 575560,
-      "sha256": "30d1ff92a53a7ba6eec1cf8fd223c1cdcd220d1809a60e3be87b2ef632301229",
-      "unpackedSize": 1363968,
-      "schema": 3,
-      "games": 1387,
+      "games": 1415,
       "since": 1794988326,
-      "at": 1797925271
+      "at": 1798011876
     }
   ]
 }
